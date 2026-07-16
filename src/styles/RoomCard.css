@@ -1,0 +1,103 @@
+/* C:\Users\ADMIN\Desktop\Hotel\src\styles\RoomCard.css */
+
+.room-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.room-card-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+}
+
+.room-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.room-card:hover .room-card-img {
+  transform: scale(1.08);
+}
+
+.room-card-badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  z-index: 2;
+}
+
+.room-card-price-tag {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  background: rgba(4, 7, 20, 0.85);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  padding: 6px 12px;
+  border-radius: var(--border-radius-sm);
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  color: var(--accent-gold);
+}
+
+.room-card-price-tag span {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.room-card-content {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.room-card-name {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  font-family: var(--font-serif);
+}
+
+.room-card-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 1.25rem;
+  flex-grow: 1;
+}
+
+.room-card-specs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  border-top: 1px solid var(--glass-border-light);
+  border-bottom: 1px solid var(--glass-border-light);
+  padding: 0.75rem 0;
+  margin-bottom: 1.25rem;
+  text-align: center;
+}
+
+.room-card-spec-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.room-card-spec-item span {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.room-card-actions {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 0.75rem;
+}

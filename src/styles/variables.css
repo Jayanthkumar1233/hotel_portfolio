@@ -1,0 +1,51 @@
+/* C:\Users\ADMIN\Desktop\Hotel\src\styles\variables.css */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+:root {
+  /* Colors */
+  --bg-primary: #040714;
+  --bg-secondary: #0a0f24;
+  --bg-card: rgba(13, 20, 47, 0.55);
+  --bg-card-hover: rgba(20, 30, 68, 0.7);
+  
+  --accent-gold: #d4af37;
+  --accent-gold-muted: #c5a880;
+  --accent-gold-light: #f3e5ab;
+  --accent-gold-rgb: 212, 175, 55;
+  
+  --text-primary: #f9f6f0;
+  --text-secondary: #a8b2d1;
+  --text-muted: #6f7a9c;
+  
+  /* Glassmorphism settings */
+  --glass-bg: rgba(4, 7, 20, 0.65);
+  --glass-border: rgba(212, 175, 55, 0.15);
+  --glass-border-light: rgba(255, 255, 255, 0.08);
+  --glass-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.6);
+  --glass-blur: blur(12px);
+
+  /* Font Families */
+  --font-serif: 'Cinzel', 'Playfair Display', serif;
+  --font-sans: 'Inter', sans-serif;
+
+  /* Spacing & Sizes */
+  --header-height: 80px;
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 16px;
+  --border-radius-xl: 24px;
+  
+  --section-padding-desktop: 100px;
+  --section-padding-tablet: 72px;
+  --section-padding-mobile: 48px;
+  --container-width: 1200px;
+  
+  --transition-smooth: 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+
+  /* Z-indices */
+  --z-back: -10;
+  --z-normal: 1;
+  --z-sticky: 100;
+  --z-modal: 1000;
+  --z-toast: 2000;
+}

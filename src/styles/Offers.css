@@ -1,0 +1,116 @@
+/* C:\Users\ADMIN\Desktop\Hotel\src\styles\Offers.css */
+
+.offers-header {
+  background-image: url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1920&q=80');
+}
+
+.offers-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.offer-detail-card {
+  padding: 3rem;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.offer-card-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+  border-right: 1px solid var(--glass-border-light);
+  padding-right: 4rem;
+}
+
+.offer-discount-badge {
+  font-family: var(--font-serif);
+  font-size: 2.5rem;
+  color: var(--accent-gold);
+  line-height: 1.1;
+  font-weight: 500;
+  text-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.offer-promo-code {
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  padding: 6px 12px;
+  background: rgba(255,255,255,0.03);
+  border: 1px dashed var(--accent-gold-muted);
+  border-radius: var(--border-radius-sm);
+  color: var(--text-primary);
+  text-transform: uppercase;
+}
+
+.offer-validity {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.offer-card-right {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.offer-card-title {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  color: var(--text-primary);
+}
+
+.offer-card-desc {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+.offer-card-inclusions {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+.offer-card-inclusion-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.offer-card-inclusion-icon {
+  color: var(--accent-gold);
+  flex-shrink: 0;
+}
+
+.offer-card-terms {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  border-top: 1px solid rgba(255,255,255,0.03);
+  padding-top: 0.75rem;
+}
+
+/* Responsive Offers */
+@media (max-width: 992px) {
+  .offer-detail-card {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 2rem;
+  }
+  .offer-card-left {
+    border-right: none;
+    border-bottom: 1px solid var(--glass-border-light);
+    padding-right: 0;
+    padding-bottom: 2rem;
+  }
+  .offer-card-inclusions {
+    grid-template-columns: 1fr;
+  }
+}

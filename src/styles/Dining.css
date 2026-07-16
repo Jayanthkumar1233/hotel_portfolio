@@ -1,0 +1,207 @@
+/* C:\Users\ADMIN\Desktop\Hotel\src\styles\Dining.css */
+
+.dining-header {
+  background-image: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1920&q=80');
+}
+
+.dining-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+}
+
+.dining-item {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.dining-item.reversed {
+  direction: rtl;
+}
+
+.dining-item.reversed * {
+  direction: ltr; /* Reset text direction inside child nodes */
+}
+
+.dining-image-wrapper {
+  overflow: hidden;
+  border-radius: var(--border-radius-lg);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  height: 420px;
+}
+
+.dining-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s ease;
+}
+
+.dining-image-wrapper:hover .dining-img {
+  transform: scale(1.05);
+}
+
+.dining-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.dining-title {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  color: var(--accent-gold);
+}
+
+.dining-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  border-top: 1px solid var(--glass-border-light);
+  border-bottom: 1px solid var(--glass-border-light);
+  padding: 1rem 0;
+  font-size: 0.9rem;
+}
+
+.dining-detail-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.dining-detail-label {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.dining-detail-value {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.dining-dishes {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.dining-dishes strong {
+  color: var(--accent-gold-muted);
+}
+
+.dining-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+/* Modal Booking Form */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(4, 7, 20, 0.85);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  z-index: var(--z-modal);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem;
+}
+
+.modal-card {
+  width: 100%;
+  max-width: 550px;
+  padding: 2.5rem;
+  position: relative;
+}
+
+.modal-close-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.modal-close-btn:hover {
+  color: var(--text-primary);
+}
+
+.modal-title {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  color: var(--accent-gold);
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.modal-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.modal-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.modal-form-field.span-2 {
+  grid-column: span 2;
+}
+
+.modal-form-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-gold);
+  font-weight: 500;
+}
+
+/* Responsive Dining */
+@media (max-width: 992px) {
+  .dining-item {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .dining-item.reversed {
+    direction: ltr;
+  }
+  .dining-image-wrapper {
+    height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .dining-details-grid {
+    grid-template-columns: 1fr;
+  }
+  .dining-actions {
+    flex-direction: column;
+  }
+  .dining-actions .btn {
+    width: 100%;
+  }
+  .modal-card {
+    padding: 1.5rem;
+  }
+  .modal-form-grid {
+    grid-template-columns: 1fr;
+  }
+  .modal-form-field.span-2 {
+    grid-column: span 1;
+  }
+}

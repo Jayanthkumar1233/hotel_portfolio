@@ -1,0 +1,119 @@
+/* C:\Users\ADMIN\Desktop\Hotel\src\styles\Experiences.css */
+
+.experiences-header {
+  background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80');
+}
+
+.experience-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2.5rem;
+}
+
+.experience-detail-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.experience-card-img-wrapper {
+  height: 260px;
+  overflow: hidden;
+  position: relative;
+}
+
+.experience-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.8s ease;
+}
+
+.experience-detail-card:hover .experience-card-img {
+  transform: scale(1.05);
+}
+
+.experience-card-price-tag {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  background: rgba(4, 7, 20, 0.85);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--glass-border);
+  padding: 6px 12px;
+  border-radius: var(--border-radius-sm);
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  color: var(--accent-gold);
+}
+
+.experience-card-content {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 1rem;
+}
+
+.experience-card-title {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  color: var(--text-primary);
+}
+
+.experience-card-desc {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  flex-grow: 1;
+}
+
+.experience-card-meta {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid var(--glass-border-light);
+  border-bottom: 1px solid var(--glass-border-light);
+  padding: 0.75rem 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.experience-card-meta span {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.experience-card-inclusions {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.experience-card-inclusion-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.experience-card-inclusion-icon {
+  color: var(--accent-gold);
+  flex-shrink: 0;
+}
+
+/* Responsive Experiences */
+@media (max-width: 992px) {
+  .experience-card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .experience-card-content {
+    padding: 1.5rem;
+  }
+}
